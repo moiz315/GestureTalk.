@@ -1,0 +1,38 @@
+🚀 STEP-BY-STEP (5 minutes quick version)
+════════════════════════════════════════════════════════════════════════════════
+
+1. Learn:     python gesture_practice_guide.py      (5 min to read)
+
+2. Prepare:   python train/preprocess.py            (2-5 min)
+
+3. Train:     python train/train.py                 (10-20 min)
+
+4. Practice:  python run.py                         (5-15 min)
+              → Show each gesture 3-5 sec
+              → Check if detected correctly
+
+5. Demo:      python run.py                         (Use anytime)
+              → Real detection with live feedback
+
+════════════════════════════════════════════════════════════════════════════════
+
+💡 PRO TIPS
+════════════════════════════════════════════════════════════════════════════════
+
+1. Always run preprocess.py before train.py
+2. Use run.py to practice and verify gestures
+3. Practice weak gestures (FOOD, HELLO, TOILET) 5+ times
+4. Move SLOWLY - let camera capture each frame
+5. Full hand must be visible in camera frame
+6. Face towards light source (no shadows)
+7. Make gestures BIG and CLEAR
+8. Repeat each gesture 2-3 times (helps recognition)
+-----------------------------------------------------------------
+START HERE:
+  1. python gesture_practice_guide.py     (learn what to do)
+  2. python train/preprocess.py           (prepare data)
+  3. python train/train.py               (train model)
+  4. python run.py                       (practice)
+  5. python run.py                       (use)
+
+

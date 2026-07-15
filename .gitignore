@@ -1,0 +1,25 @@
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.vscode/
+.idea/
+*.log
+*.tmp
+*.mp3
+*.wav
+*.egg-info/
+/.pytest_cache/
+/.mypy_cache/
+
+# Optional: large datasets or model checkpoints
+/data/landmarks/
+
+# Ignore generated evaluation artifacts and temporary files
+models/graphs/
+models/misclassified.csv
+data/processed/files_*.npy
+.ipynb_checkpoints/
